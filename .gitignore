@@ -9,3 +9,8 @@ data/batches/*.csv
 *.joblib
 *.pkl
 .env
+# Ignore root working scratchpad folders (keep .gitkeep only)
+/src/*
+!/src/.gitkeep
+/tests/*
+!/tests/.gitkeep
