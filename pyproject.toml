@@ -1,0 +1,31 @@
+[project]
+name = "pcai-p01-flow-triage"
+version = "0.1.0"
+description = "PCAI Batch 7 - Day 1 Starter Repo: Data Contracts, Testing & Leakage-Safe Preprocessing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "pydantic>=2.7.0",
+    "scikit-learn>=1.5.0",
+    "pytest>=8.0.0",
+    "ruff>=0.5.0",
+    "pre-commit>=3.7.0",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+profiling = ["ydata-profiling>=4.8.0"]
+monitoring = ["duckdb>=1.0.0", "streamlit>=1.36.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
