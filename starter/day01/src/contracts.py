@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import logging
 from pathlib import Path
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
+
+logger = logging.getLogger(__name__)
 
 # Columns that leak attacker identity or exact schedule — excluded from ML features
 LEAKAGE_COLUMNS: tuple[str, ...] = (
@@ -38,6 +41,10 @@ def validate_batch_csv(csv_path: Path | str) -> tuple[bool, list[str]]:
         (is_valid, errors): True with empty list if all rows pass;
         False with a list of human-readable error messages otherwise.
     """
+
+    path = Path(csv_path)
+    logger.info("Validating batch: %s", path.name)
+
     # TODO 2:
     # 1. Load csv_path with pandas (pd.read_csv(csv_path))
     # 2. Strip leading/trailing whitespace from column names
