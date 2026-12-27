@@ -42,25 +42,34 @@ uv run python scripts/test_ollama.py
 
 ---
 
-## 3. GitHub Branch Workflow (For Pairs)
+## 3. GitHub Submission Workflow (Fork & Pull Request)
 
-Never commit broken code straight to `main`:
+1. Click **Fork** on `https://github.com/metaskills-institute/pcai-batch7` to create your own copy.
+2. Clone **your fork** locally:
 
-```bash
-git checkout -b day1/<your-name>-contracts
-git status
-git add .
-git commit -m "feat(p01): add pydantic flow contract and batch validator"
-git push -u origin day1/<your-name>-contracts
-```
+   ```bash
+   git clone https://github.com/<your-github-username>/pcai-batch7.git
+   cd pcai-batch7
+   ```
 
-Then open a Pull Request and have your pair partner review it!
+3. Save your work inside your own folder: `submissions/<your-name>/`
+4. Create a branch, commit, and push to your fork:
+
+   ```bash
+   git checkout -b day1/<your-name>
+   git status
+   git add submissions/<your-name>/
+   git commit -m "feat(p01): day 1 submission"
+   git push -u origin day1/<your-name>
+   ```
+
+5. On GitHub, click **Contribute → Open pull request** to submit back to `metaskills-institute/pcai-batch7`.
 
 ---
 
 ## 4. Real Dataset: CIC-IDS2017 (Monday & Tuesday)
 
-- **Official Source:** https://www.unb.ca/cic/datasets/ids-2017.html (`MachineLearningCSV.zip`)
+- **Official Source:** <https://www.unb.ca/cic/datasets/ids-2017.html> (`MachineLearningCSV.zip`)
 - **Day 1 Slices:**
   - `Monday-WorkingHours.pcap_ISCX.csv` (normal / benign traffic)
   - `Tuesday-WorkingHours.pcap_ISCX.csv` (normal + FTP-Patator 9:20–10:20 & SSH-Patator 14:00–15:00)

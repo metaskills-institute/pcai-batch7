@@ -1,9 +1,3 @@
-# Create folder structure
-mkdir data\raw, data\batches, submissions\pair_a, submissions\pair_b -Force
-New-Item data\raw\.gitkeep, data\batches\.gitkeep, submissions\pair_a\.gitkeep, submissions\pair_b\.gitkeep -ItemType File -Force | Out-Null
-
-# Create .gitignore (keeps .venv, caches, and large raw datasets out of GitHub)
-@"
 .venv/
 __pycache__/
 *.pyc
@@ -15,4 +9,3 @@ data/batches/*.csv
 *.joblib
 *.pkl
 .env
-"@ | Set-Content .gitignore
