@@ -14,3 +14,8 @@ data/batches/*.csv
 !/src/.gitkeep
 /tests/*
 !/tests/.gitkeep
+# Future PCAI module outputs (keep folders, ignore generated/large files)
+/models/*
+!/models/.gitkeep
+/reports/*
+!/reports/.gitkeep
