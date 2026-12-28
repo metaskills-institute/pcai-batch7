@@ -1341,10 +1341,11 @@ wheels = [
 ]
 
 [[package]]
-name = "pcai-p01-flow-triage"
+name = "pcai"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "duckdb" },
     { name = "httpx" },
     { name = "numpy" },
     { name = "pandas" },
@@ -1369,6 +1370,7 @@ profiling = [
 
 [package.metadata]
 requires-dist = [
+    { name = "duckdb", specifier = ">=2.0.1" },
     { name = "duckdb", marker = "extra == 'monitoring'", specifier = ">=1.0.0" },
     { name = "httpx", specifier = ">=0.27.0" },
     { name = "numpy", specifier = ">=1.26.0" },
